@@ -13,9 +13,10 @@ from osc import parse_osc
 #   - IN1 & IN2 Pins (connected to L293D Input pins) for direction control
 # Adjust these GPIO numbers to match your physical ESP32 wiring:
 FAN_PINS = {
-    "fan1": {"pwm": 12, "in1": 14, "in2": 27},
-    "fan2": {"pwm": 13, "in1": 25, "in2": 26},
-    "fan3": {"pwm": 15, "in1": 32, "in2": 33}
+    "fan1": {"pwm": 25, "in1": 35, "in2": 34},
+    "fan2": {"pwm": 26, "in1": 33, "in2": 32},
+    "fan3": {"pwm": 2, "in1": 5, "in2": 18},
+    "fan4": {"pwm": 4, "in1": 19, "in2": 21}
 }
 
 # ==========================================
